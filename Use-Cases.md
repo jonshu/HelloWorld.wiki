@@ -25,7 +25,7 @@ to a participating actor, if any <br>
 
 **Flow of Events for Extensions (Alternate Scenarios):** <br>
 What could go wrong? List the exceptions to the routine and describe how they are handled
---> 1a. For example, actor enters invalid data
+--> 1a. For example, actor enters invalid data <br>
 <-- 2a. For example, power outage, network failure, or requested data unavailable
 
 **Analyst:  (Student name) Billy Bob** 
