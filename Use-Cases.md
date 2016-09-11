@@ -1,23 +1,26 @@
 Use Cases 
 
-`<table style="width:100%">
+<table style="width:100%">
   <tr>
-    <th>Firstname</th>
-    <th>Lastname</th>
+    <th>Use Case UC-1</th>
+    <th>Description</th>
   </tr>
   <tr>
-    <td>Jill</td>
-    <td>Smith</td>
+    <td>Related Requirement</td>
+    <td>List of the requirements</td>
 
   </tr>
   <tr>
-    <td>Eve</td>
-    <td>Jackson</td>
+    <td>Initiating Actor</td>
+    <td>Actor who initiates interaction</td>
 
   </tr>
   <tr>
-    <td>John</td>
-    <td>Doe</td>
+    <td>Actor's Goal</td>
+    <td>Informal description of the </td>
+  <tr>
+    <td>Actor's Goal</td>
+    <td>Informal description of the </td>
  
   </tr>
-</table>`
+</table>
