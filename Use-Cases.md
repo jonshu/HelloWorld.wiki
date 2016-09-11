@@ -1,5 +1,4 @@
 Use Cases Example 
-Reference: from page 98 from [Software Engineering by Ivan Marsic](http://www.ece.rutgers.edu/~marsic/books/SE/book-SE_marsic.pdf) http://www.ece.rutgers.edu/~marsic/books/SE/book-SE_marsic.pdf
 
 
 ***
@@ -31,3 +30,6 @@ What could go wrong? List the exceptions to the routine and describe how they ar
 
 **Analyst:  (Student name) Billy Bob** 
 ***
+
+
+Reference: from page 98 from [Software Engineering by Ivan Marsic](http://www.ece.rutgers.edu/~marsic/books/SE/book-SE_marsic.pdf) http://www.ece.rutgers.edu/~marsic/books/SE/book-SE_marsic.pdf
