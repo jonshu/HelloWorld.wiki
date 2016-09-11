@@ -20,7 +20,7 @@ Use Cases
 the direction of interaction, to- or from the system)
 
 <-- 2. The system’s reaction or response to the stimulus; the system can also send a message
-to a participating actor, if any
+to a participating actor, if any <br>
 --> 3. .....
 
 **Flow of Events for Extensions (Alternate Scenarios):**
