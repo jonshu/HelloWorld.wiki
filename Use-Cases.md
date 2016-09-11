@@ -2,7 +2,7 @@ Use Cases
 
 
 ***
-### Use Case UC-#: Name / Identifier [verb phrase]
+### Use Case UC-#:    Name / Identifier [verb phrase]
 **Related Require’ts:** List of the requirements that are addressed by this use case
 
 **Initiating Actor:** Actor who initiates interaction with the system to accomplish a goal
@@ -28,4 +28,5 @@ What could go wrong? List the exceptions to the routine and describe how they ar
 --> 1a. For example, actor enters invalid data
 <-- 2a. For example, power outage, network failure, or requested data unavailable
 
+**Analyst:  (Your name) Bill Bob** 
 ***
