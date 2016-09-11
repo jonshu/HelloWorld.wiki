@@ -28,5 +28,5 @@ What could go wrong? List the exceptions to the routine and describe how they ar
 --> 1a. For example, actor enters invalid data
 <-- 2a. For example, power outage, network failure, or requested data unavailable
 
-**Analyst:  (Your name) Bill Bob** 
+**Analyst:  (Student name) Billy Bob** 
 ***
