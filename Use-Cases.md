@@ -42,8 +42,8 @@ Use Cases
 
   <tr>
     <td>Flow of Events for Extensions (Alternate Scenarios):</td>
-    <td>What could go wrong? List the exceptions to the routine and describe how they are handled
---> 1a. For example, actor enters invalid data
+    <td>What could go wrong? List the exceptions to the routine and describe how they are handled. <br>
+--> 1a. For example, actor enters invalid data. <br>
 <-- 2a. For example, power outage, network failure, or requested data unavailable</td>
   </tr>
 
