@@ -2,7 +2,7 @@ Use Cases
 
 
 ***
-Use Case UC-#: Name / Identifier [verb phrase]
+# Use Case UC-#: Name / Identifier [verb phrase]
 
 Related Require’ts: List of the requirements that are addressed by this use case
 Initiating Actor: Actor who initiates interaction with the system to accomplish a goal
