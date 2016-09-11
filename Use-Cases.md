@@ -21,7 +21,7 @@ the direction of interaction, to- or from the system)
 
 <-- 2. The system’s reaction or response to the stimulus; the system can also send a message
 to a participating actor, if any
---> 3. …
+--> 3. .....
 
 **Flow of Events for Extensions (Alternate Scenarios):**
 What could go wrong? List the exceptions to the routine and describe how they are handled
