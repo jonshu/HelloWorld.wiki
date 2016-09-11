@@ -41,13 +41,10 @@ Use Cases
   </tr>
 
   <tr>
-    <td>Actor's Goal</td>
-    <td>Informal description of the </td>
-  </tr>
-
-  <tr>
-    <td>Actor's Goal</td>
-    <td>Informal description of the </td>
+    <td>Flow of Events for Extensions (Alternate Scenarios):</td>
+    <td>What could go wrong? List the exceptions to the routine and describe how they are handled
+--> 1a. For example, actor enters invalid data
+<-- 2a. For example, power outage, network failure, or requested data unavailable</td>
   </tr>
 
 </table>
