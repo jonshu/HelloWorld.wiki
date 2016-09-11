@@ -32,4 +32,4 @@ What could go wrong? List the exceptions to the routine and describe how they ar
 ***
 
 
-Reference: from page 98 from [Software Engineering by Ivan Marsic](http://www.ece.rutgers.edu/~marsic/books/SE/book-SE_marsic.pdf) http://www.ece.rutgers.edu/~marsic/books/SE/book-SE_marsic.pdf
+Reference: from page 98 from [Software Engineering by Ivan Marsic](http://www.ece.rutgers.edu/~marsic/books/SE/book-SE_marsic.pdf) 
