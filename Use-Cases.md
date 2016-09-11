@@ -15,7 +15,7 @@ Use Cases
 
 **Postconditions:** What are the results after the goal is achieved or abandoned; i.e., what must be true about the system at the time the execution of this use case is completed
 
-**Flow of Events for Main Success Scenario:**
+**Flow of Events for Main Success Scenario:** <br>
 --> 1. The initiating actor delivers an action or stimulus to the system (the arrow indicates
 the direction of interaction, to- or from the system)
 
@@ -23,7 +23,7 @@ the direction of interaction, to- or from the system)
 to a participating actor, if any <br>
 --> 3. .....
 
-**Flow of Events for Extensions (Alternate Scenarios):**
+**Flow of Events for Extensions (Alternate Scenarios):** <br>
 What could go wrong? List the exceptions to the routine and describe how they are handled
 --> 1a. For example, actor enters invalid data
 <-- 2a. For example, power outage, network failure, or requested data unavailable
