@@ -1,6 +1,6 @@
 Welcome to the HelloWorld wiki!
 
-![](https://en.wikipedia.org/wiki/Use_Case_Diagram#/media/File:Use_case_restaurant_model.svg)
+![](http://www.uml-diagrams.org/use-case-diagrams/business-use-case-diagram-elements.png)
 
 ***
 ### Use Case UC-#1:    Name / Identifier [verb phrase]
