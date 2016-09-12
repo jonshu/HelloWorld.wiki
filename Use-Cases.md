@@ -35,7 +35,7 @@ What could go wrong? List the exceptions to the routine and describe how they ar
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
-| zebra stripes are neat  $1 |
+| zebra stripes | are neat      |  $1   |
 
 
 Reference: from page 98 from [Software Engineering by Ivan Marsic](http://www.ece.rutgers.edu/~marsic/books/SE/book-SE_marsic.pdf) 
